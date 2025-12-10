@@ -1,0 +1,29 @@
+from pydantic import BaseModel
+
+class Transaction(BaseModel):
+    transaction_id: str
+    date: str
+    customer_id: str
+    customer_name: str
+    phone_number: str
+    gender: str
+    age: int
+    customer_region: str
+    customer_type: str
+    product_id: str
+    product_name: str
+    brand: str
+    product_category: str
+    tags: str
+    quantity: int
+    price_per_unit: int
+    discount_percentage: int
+    total_amount: int
+    final_amount: int
+    payment_method: str
+    order_status: str
+    delivery_type: str
+    store_id: str
+    store_location: str
+    salesperson_id: str
+    employee_name: str
